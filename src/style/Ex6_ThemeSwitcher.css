@@ -1,0 +1,40 @@
+.theme-container {
+  max-width: 420px;
+  padding: 42px 0 38px 0;
+  border-radius: 8px;
+  margin: 48px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.25s, color 0.25s;
+  min-width: 350px;
+}
+.theme-container.light {
+  background: #fff;
+  color: #222;
+}
+.theme-container.dark {
+  background: #1c1c1c;
+  color: #fff;
+}
+.theme-title {
+  font-size: 2rem;
+  margin-bottom: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.theme-btn {
+  background: #2084f3;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: 2px solid #1976d2;
+  border-radius: 10px;
+  padding: 14px 32px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.theme-btn:hover {
+  background: #176ddc;
+}

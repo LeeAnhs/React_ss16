@@ -1,0 +1,70 @@
+.userform-bg {
+  background: #222;
+  padding: 60px 0 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.userform-box {
+  background: #fff;
+  margin: 0 auto;
+  padding: 32px 28px 20px 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.userform-title {
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+}
+.userform-input {
+  background: #0ff6ff;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 14px;
+  margin-bottom: 13px;
+  font-size: 15px;
+}
+
+.userform-btns {
+  display: flex;
+  gap: 16px;
+  margin: 12px 0 0 0;
+}
+.userform-btn {
+  background: #2477d3;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 7px;
+  padding: 8px 22px;
+  cursor: pointer;
+}
+.userform-btn:hover {
+  background: #1760b4;
+}
+.userform-error {
+  margin-top: 16px;
+  color: #ff3e3e;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 500;
+}
+.userform-result {
+  background: #e1f8ff;
+  color: #222;
+  margin: 25px auto 0 auto;
+  max-width: 420px;
+  padding: 18px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 18px rgba(0,0,0,0.07);
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}

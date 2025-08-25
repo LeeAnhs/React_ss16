@@ -1,0 +1,42 @@
+.login-status-container {
+  background: #181818;
+  padding: 50px 0;
+}
+
+.login-status-box {
+  background: #eaf6ff;
+  border-radius: 20px;
+  max-width: 370px;
+  margin: 0 auto;
+  padding: 36px 28px 32px 28px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-status-message {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  font-size: 1.5rem;
+  margin-bottom: 28px;
+  color: #222;
+}
+
+
+.login-status-btn {
+  background-color: #2084f3;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 36px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-status-btn:hover {
+  background-color: #176ddc;
+}
